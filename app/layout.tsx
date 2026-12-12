@@ -18,8 +18,8 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Reza 'Echaa' Rahmawati | SOC Analyst Portfolio",
-  description: "Portfolio of Reza Rahmawati — Aspiring SOC Analyst, Information Systems & AI Engineering.",
+  title: "dezssertsoul | SOC Analyst Portfolio",
+  description: "My Portfolio — Information Systems.",
 };
 
 export default function RootLayout({
